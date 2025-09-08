@@ -9,13 +9,13 @@ from sklearn.metrics import accuracy_score, classification_report
 url = "https://raw.githubusercontent.com/dD2405/Twitter_Sentiment_Analysis/master/train.csv"
 df = pd.read_csv(url)
 
-# Use first 2000 rows for speed
+
 df = df.head(2000)
 
 print("Dataset Sample:")
 print(df.head())
 
-# 2. Features and labels
+ 
 X = df['tweet']      
 y = df['label']       
 
@@ -47,3 +47,4 @@ test_tweet = ["I love using Python for Data Science!"]
 test_vec = vectorizer.transform(test_tweet)
 prediction = model.predict(test_vec)
 print("\nTest Tweet Sentiment Prediction (1=positive, 0=negative):", prediction[0])
+
